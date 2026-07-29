@@ -76,4 +76,4 @@ if __name__ == "__main__":
             f"📅 未来七天天气\n\n{seven_days_weather_msg}"
         )
         print(total_msg)
-        notify.send("昆山天气", total_msg)
+        notify.send("今日天气", total_msg)
