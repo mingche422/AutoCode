@@ -1,0 +1,18 @@
+import os
+
+proxy_vars = [
+    "HTTP_PROXY",
+    "HTTPS_PROXY",
+    "ALL_PROXY",
+    "http_proxy",
+    "https_proxy",
+    "all_proxy",
+]
+
+for key in proxy_vars:
+    os.environ.pop(key, None)
+
+print("已清除当前 Python 进程中的所有代理环境变量")
+
+for key in proxy_vars:
+    print(f"{key} =", os.environ.get(key))
